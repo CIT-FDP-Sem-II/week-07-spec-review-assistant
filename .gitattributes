@@ -1,0 +1,6 @@
+# PDFs are binary. Without this, Git on Windows rewrites their line endings
+# on checkout and the files stop being valid PDFs.
+*.pdf binary
+
+# Everything else is text; normalise to LF in the repository.
+* text=auto
