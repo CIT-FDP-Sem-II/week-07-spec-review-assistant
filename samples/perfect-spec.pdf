@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1659 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Word Counter) Tj T*
+() Tj T*
+(1. PROBLEM STATEMENT) Tj T*
+(Markers need a word count for submitted essays that matches the) Tj T*
+(one the department's handbook defines. Word processors disagree) Tj T*
+(with each other, so a single agreed count is needed.) Tj T*
+(Not a goal: checking spelling, grammar or plagiarism.) Tj T*
+() Tj T*
+(2. FUNCTIONAL REQUIREMENTS) Tj T*
+(FR-1 The system accepts exactly one path to a UTF-8 .txt file.) Tj T*
+(FR-2 The system counts a word as a run of characters separated by) Tj T*
+(     one or more of: space, tab, newline.) Tj T*
+(FR-3 The system prints the count as a single integer and nothing else.) Tj T*
+() Tj T*
+(3. NON-FUNCTIONAL REQUIREMENTS) Tj T*
+(NFR-1 A 10,000-word file is counted in under 1 second.) Tj T*
+(NFR-2 The file is read once and never modified.) Tj T*
+() Tj T*
+(4. OUT OF SCOPE) Tj T*
+(Any file format other than plain text. PDF, DOCX and RTF are) Tj T*
+(rejected by FR-1 and are not converted.) Tj T*
+() Tj T*
+(5. ACCEPTANCE CRITERIA) Tj T*
+(AC-1 Given a file containing 'a b c', the output is exactly 3.) Tj T*
+(     Tests FR-2, FR-3.) Tj T*
+(AC-2 Given an empty file, the output is exactly 0. Tests FR-2.) Tj T*
+(AC-3 Given a file of 10,000 words, the run takes under 1 second.) Tj T*
+(     Tests NFR-1.) Tj T*
+(AC-4 Given a path that does not exist, the program prints) Tj T*
+(     'Cannot find <path>' and exits with code 1. Tests FR-1.) Tj T*
+(AC-5 Given two paths, the program prints a usage line and exits) Tj T*
+(     with code 2. Tests FR-1.) Tj T*
+(AC-6 After any run, the input file's modification time is) Tj T*
+(     unchanged. Tests NFR-2.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2022
+%%EOF

@@ -1,0 +1,281 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 1 of 10\)) Tj T*
+() Tj T*
+(SECTION 1) Tj T*
+(FR-11 The system records each item with a unique code.) Tj T*
+(FR-12 The system reports stock below the reorder level.) Tj T*
+(NFR-11 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-11 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-12.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 2 of 10\)) Tj T*
+() Tj T*
+(SECTION 2) Tj T*
+(FR-21 The system records each item with a unique code.) Tj T*
+(FR-22 The system reports stock below the reorder level.) Tj T*
+(NFR-21 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-21 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-22.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 3 of 10\)) Tj T*
+() Tj T*
+(SECTION 3) Tj T*
+(FR-31 The system records each item with a unique code.) Tj T*
+(FR-32 The system reports stock below the reorder level.) Tj T*
+(NFR-31 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-31 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-32.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 4 of 10\)) Tj T*
+() Tj T*
+(SECTION 4) Tj T*
+(FR-41 The system records each item with a unique code.) Tj T*
+(FR-42 The system reports stock below the reorder level.) Tj T*
+(NFR-41 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-41 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-42.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 5 of 10\)) Tj T*
+() Tj T*
+(SECTION 5) Tj T*
+(FR-51 The system records each item with a unique code.) Tj T*
+(FR-52 The system reports stock below the reorder level.) Tj T*
+(NFR-51 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-51 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-52.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 6 of 10\)) Tj T*
+() Tj T*
+(SECTION 6) Tj T*
+(FR-61 The system records each item with a unique code.) Tj T*
+(FR-62 The system reports stock below the reorder level.) Tj T*
+(NFR-61 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-61 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-62.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 7 of 10\)) Tj T*
+() Tj T*
+(SECTION 7) Tj T*
+(FR-71 The system records each item with a unique code.) Tj T*
+(FR-72 The system reports stock below the reorder level.) Tj T*
+(NFR-71 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-71 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-72.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 8 of 10\)) Tj T*
+() Tj T*
+(SECTION 8) Tj T*
+(FR-81 The system records each item with a unique code.) Tj T*
+(FR-82 The system reports stock below the reorder level.) Tj T*
+(NFR-81 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-81 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-82.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 570 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 9 of 10\)) Tj T*
+() Tj T*
+(SECTION 9) Tj T*
+(FR-91 The system records each item with a unique code.) Tj T*
+(FR-92 The system reports stock below the reorder level.) Tj T*
+(NFR-91 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-91 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-92.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 577 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Inventory System \(page 10 of 10\)) Tj T*
+() Tj T*
+(SECTION 10) Tj T*
+(FR-101 The system records each item with a unique code.) Tj T*
+(FR-102 The system reports stock below the reorder level.) Tj T*
+(NFR-101 A query over 10,000 items returns in under 2 seconds.) Tj T*
+(AC-101 Given an item below its reorder level, it appears) Tj T*
+(      in the reorder report. Tests FR-102.) Tj T*
+() Tj T*
+(This page exists to make the document ten pages long, which is) Tj T*
+(the upper boundary stated in NFR-1 of the Spec Review Assistant.) Tj T*
+ET
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000177 00000 n 
+0000000247 00000 n 
+0000000373 00000 n 
+0000000994 00000 n 
+0000001120 00000 n 
+0000001741 00000 n 
+0000001867 00000 n 
+0000002488 00000 n 
+0000002616 00000 n 
+0000003238 00000 n 
+0000003366 00000 n 
+0000003988 00000 n 
+0000004116 00000 n 
+0000004738 00000 n 
+0000004866 00000 n 
+0000005488 00000 n 
+0000005616 00000 n 
+0000006238 00000 n 
+0000006366 00000 n 
+0000006988 00000 n 
+0000007116 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+7745
+%%EOF

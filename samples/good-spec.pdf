@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 742 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Reading List Checker) Tj T*
+() Tj T*
+(1. PROBLEM STATEMENT) Tj T*
+(Lecturers upload reading lists as plain text. Links go dead over) Tj T*
+(the summer. This tool reports which entries no longer resolve, so) Tj T*
+(they can be fixed before term starts.) Tj T*
+(Not a goal: judging whether a reading is any good.) Tj T*
+() Tj T*
+(2. FUNCTIONAL REQUIREMENTS) Tj T*
+(FR-1 The system accepts a path to a UTF-8 text file.) Tj T*
+(FR-2 The system treats each non-empty line as one entry.) Tj T*
+(FR-3 The system extracts the first http or https URL per entry.) Tj T*
+(FR-4 The system requests each URL once and records the status code.) Tj T*
+(FR-5 The system reports any entry whose status is not 200.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 817 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(3. NON-FUNCTIONAL REQUIREMENTS) Tj T*
+(NFR-1 A 200-entry list completes in under 60 seconds.) Tj T*
+(NFR-2 No URL is requested more than once per run.) Tj T*
+(NFR-3 A request that does not answer within 10 seconds is a failure.) Tj T*
+() Tj T*
+(4. OUT OF SCOPE) Tj T*
+(Checking that a link points at the correct edition.) Tj T*
+(Fixing or replacing broken links.) Tj T*
+() Tj T*
+(5. ACCEPTANCE CRITERIA) Tj T*
+(AC-1 Given a list of 5 valid URLs, the report is empty. Tests FR-5.) Tj T*
+(AC-2 Given a 404 URL, it appears in the report. Tests FR-4, FR-5.) Tj T*
+(AC-3 Given a missing file, the program prints Cannot find and) Tj T*
+(     exits 1. Tests FR-1.) Tj T*
+(AC-4 A host that never answers is reported after 10 seconds,) Tj T*
+(     not sooner and not never. Tests NFR-3.) Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000001110 00000 n 
+0000001236 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2104
+%%EOF

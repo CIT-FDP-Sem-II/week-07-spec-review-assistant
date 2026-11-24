@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 785 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+16 TL
+(SPEC - Student Portal Notifications) Tj T*
+() Tj T*
+(1. OVERVIEW) Tj T*
+(The system should notify users about important updates in a timely) Tj T*
+(manner. It must be user-friendly and handle errors appropriately.) Tj T*
+() Tj T*
+(2. REQUIREMENTS) Tj T*
+(The system will process notifications efficiently.) Tj T*
+(Users should receive relevant information quickly.) Tj T*
+(The interface must be intuitive and responsive.) Tj T*
+(Data should be stored securely.) Tj T*
+(The system should scale as needed.) Tj T*
+(Administrators can configure settings as required.) Tj T*
+() Tj T*
+(3. SUCCESS CRITERIA) Tj T*
+(Users are satisfied with the notification experience.) Tj T*
+(The system performs well under load.) Tj T*
+(Errors are handled gracefully.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1147
+%%EOF

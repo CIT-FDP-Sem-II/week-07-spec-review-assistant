@@ -1,0 +1,5 @@
+# Week 7 - Python 3.11+
+google-genai
+python-dotenv
+pypdf
+pytest
